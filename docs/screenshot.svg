@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="Arial, Helvetica, sans-serif">
+<rect width="1200" height="675" fill="#FFF8F0"/>
+<rect x="0" y="0" width="1200" height="14" fill="#2563EB"/>
+<circle cx="1120" cy="70" r="120" fill="#2563EB" opacity="0.10"/>
+<circle cx="70" cy="640" r="90" fill="#2563EB" opacity="0.10"/>
+<text x="64" y="92" font-size="46" font-weight="bold" fill="#111111">Remote Jobs Automation</text>
+<text x="64" y="134" font-size="24" fill="#444444">A structured job-search operating system, not a scraper</text>
+<rect x="64" y="158" width="1072" height="430" rx="22" fill="#FFFFFF" stroke="#E8DCCB" stroke-width="2"/>
+<rect x="96" y="210" width="188" height="170" rx="16" fill="#FFF8F0" stroke="#2563EB" stroke-width="2"/>
+<text x="190.0" y="262" font-size="21" font-weight="bold" fill="#111111" text-anchor="middle">1 · Target</text><text x="190.0" y="302" font-size="17" fill="#444444" text-anchor="middle">role families</text><text x="190.0" y="328" font-size="17" fill="#444444" text-anchor="middle">chosen first,</text><text x="190.0" y="354" font-size="17" fill="#444444" text-anchor="middle">not spray-and-pray</text><text x="300" y="300" font-size="34" font-weight="bold" fill="#2563EB" text-anchor="middle">&#8594;</text><rect x="320" y="210" width="188" height="170" rx="16" fill="#FFF8F0" stroke="#2563EB" stroke-width="2"/>
+<text x="414.0" y="262" font-size="21" font-weight="bold" fill="#111111" text-anchor="middle">2 · CV variants</text><text x="414.0" y="302" font-size="17" fill="#444444" text-anchor="middle">Customer Success</text><text x="414.0" y="328" font-size="17" fill="#444444" text-anchor="middle">Project</text><text x="414.0" y="354" font-size="17" fill="#444444" text-anchor="middle">Coordinator</text><text x="524" y="300" font-size="34" font-weight="bold" fill="#2563EB" text-anchor="middle">&#8594;</text><rect x="544" y="210" width="188" height="170" rx="16" fill="#FFF8F0" stroke="#2563EB" stroke-width="2"/>
+<text x="638.0" y="262" font-size="21" font-weight="bold" fill="#111111" text-anchor="middle">3 · Tailor</text><text x="638.0" y="302" font-size="17" fill="#444444" text-anchor="middle">cover letter +</text><text x="638.0" y="328" font-size="17" fill="#444444" text-anchor="middle">application pack</text><text x="638.0" y="354" font-size="17" fill="#444444" text-anchor="middle">per posting</text><text x="748" y="300" font-size="34" font-weight="bold" fill="#2563EB" text-anchor="middle">&#8594;</text><rect x="768" y="210" width="188" height="170" rx="16" fill="#FFF8F0" stroke="#2563EB" stroke-width="2"/>
+<text x="862.0" y="262" font-size="21" font-weight="bold" fill="#111111" text-anchor="middle">4 · Track</text><text x="862.0" y="302" font-size="17" fill="#444444" text-anchor="middle">application →</text><text x="862.0" y="328" font-size="17" fill="#444444" text-anchor="middle">interview</text><text x="862.0" y="354" font-size="17" fill="#444444" text-anchor="middle">pipeline</text><text x="972" y="300" font-size="34" font-weight="bold" fill="#2563EB" text-anchor="middle">&#8594;</text><rect x="992" y="210" width="140" height="170" rx="16" fill="#FFF8F0" stroke="#2563EB" stroke-width="2"/>
+<text x="1062.0" y="262" font-size="21" font-weight="bold" fill="#111111" text-anchor="middle">Follow up</text><text x="1062.0" y="302" font-size="17" fill="#444444" text-anchor="middle">status checked,</text><text x="1062.0" y="328" font-size="17" fill="#444444" text-anchor="middle">next step</text><text x="1062.0" y="354" font-size="17" fill="#444444" text-anchor="middle">dated</text><text x="104" y="462" font-size="23" fill="#222222">CVs, cover letters and live tracker</text>
+<text x="1096" y="462" font-size="23" font-weight="bold" fill="#2563EB" text-anchor="end">private — not published</text>
+<line x1="104" y1="480" x2="1096" y2="480" stroke="#EEE2D2" stroke-width="2"/><text x="104" y="514" font-size="23" fill="#222222">System status</text>
+<text x="1096" y="514" font-size="23" font-weight="bold" fill="#2563EB" text-anchor="end">in active use for live applications</text>
+<line x1="104" y1="532" x2="1096" y2="532" stroke="#EEE2D2" stroke-width="2"/>
+<rect x="64" y="612" width="330" height="36" rx="18" fill="#111111"/>
+<text x="229" y="637" font-size="18" font-weight="bold" fill="#FFF8F0" text-anchor="middle">Case study</text>
+<text x="1136" y="637" font-size="18" fill="#666666" text-anchor="end">Enjy Alkady — portfolio</text>
+</svg>
